@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Aziz C. Ahaddin | Software Engineer &amp; Web Systems Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="status-dot"></span>
+        <span>Ahaddin</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">BSIT-3A &bull; Cotabato State University</div>
+          <h1>Al-Aziz C. Ahaddin</h1>
+          <p class="subtitle">Aspiring Software Engineer &amp; Web Systems Builder</p>
+          <p class="hero-desc">
+            Third-year Information Technology student focused on software architecture, clean backend logic,
+            and database-backed web systems built with PHP, MySQL, and PDO.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Program</span>
+              <span class="meta-value">BS Information Technology (3rd Year)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Cotabato City, Philippines</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Software Development &amp; CRUD Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <p>node@csu-bsit3a:~</p>
+          </div>
+          <div class="terminal-body">
+            <div class="profile-row">
+              <img src="assets/profile.png" alt="Al-Aziz C. Ahaddin" class="avatar-subtle" />
+              <div>
+                <div class="profile-name">Al-Aziz C. Ahaddin</div>
+                <div class="profile-role">BSIT-3A &bull; Cotabato State University</div>
+              </div>
+            </div>
+            <div class="console-lines">
+              <p><span class="prompt">$</span> whoami</p>
+              <p class="out">aspiring-software-engineer</p>
+              <p><span class="prompt">$</span> check-services --xampp</p>
+              <p class="out">[OK] Apache/PHP &amp; MySQL PDO Local Environment</p>
+              <p><span class="prompt">$</span> list-deployments</p>
+              <p class="out">5 active local web systems ready on localhost</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Profile</span>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am <strong>Al-Aziz C. Ahaddin</strong>, a third-year BSIT-3A student at
+              <strong>Cotabato State University</strong> working toward a career in Software Engineering.
+              My coursework and coding practice center on modular application design, data structures,
+              algorithmic problem solving, and deploying reliable web applications.
+            </p>
+            <p>
+              Alongside software development fundamentals, I build structured PHP and MySQL applications using PDO prepared
+              statements, server-side input validation, and clean relational schemas hosted on local XAMPP stacks.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <h3>Software Engineering Track</h3>
+              <p>Object-oriented programming, clean code principles, version control workflows, and full-stack web logic.</p>
+            </div>
+            <div class="highlight-box">
+              <h3>Backend &amp; Database</h3>
+              <p>Relational schema design in MySQL, PDO security practices, and full CRUD lifecycle workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Local XAMPP Deployments</span>
+          <h2>PROJECTS</h2>
+          <p class="section-sub">
+            Click any project card below to launch its live local instance on <code>localhost</code>.
+            Make sure Apache and MySQL are running in XAMPP.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All Systems (5)</button>
+          <button class="filter-btn" data-filter="academic">Academic &amp; Library</button>
+          <button class="filter-btn" data-filter="operations">Operations &amp; Commerce</button>
+        </div>
+
+        <div class="projects-grid">
+          <a href="http://localhost/library-system/index.php" target="_blank" rel="noopener" class="project-card" data-category="academic">
+            <div class="card-top">
+              <span class="tag">PHP &bull; MySQL &bull; PDO</span>
+              <span class="port-badge">/library-system</span>
+            </div>
+            <h3>Library Information System</h3>
+            <p>
+              Manages school library book catalogs with title, author, category, and whole-number copy tracking
+              including zero-stock validation.
+            </p>
+            <div class="card-footer">
+              <span class="db-name">DB: library_db</span>
+              <span class="launch-link">Open on Localhost &rarr;</span>
+            </div>
+          </a>
+
+          <a href="http://localhost/enrollment-system/index.php" target="_blank" rel="noopener" class="project-card" data-category="academic">
+            <div class="card-top">
+              <span class="tag">PHP &bull; MySQL &bull; PDO</span>
+              <span class="port-badge">/enrollment-system</span>
+            </div>
+            <h3>Enrollment Information System</h3>
+            <p>
+              Tracks student course registrations per semester with strict status enforcement between
+              Enrolled and Dropped states.
+            </p>
+            <div class="card-footer">
+              <span class="db-name">DB: enrollment_db</span>
+              <span class="launch-link">Open on Localhost &rarr;</span>
+            </div>
+          </a>
+
+          <a href="http://localhost/student-system/index.php" target="_blank" rel="noopener" class="project-card" data-category="academic">
+            <div class="card-top">
+              <span class="tag">PHP &bull; MySQL &bull; PDO</span>
+              <span class="port-badge">/student-system</span>
+            </div>
+            <h3>Student Information System</h3>
+            <p>
+              Centralizes student academic records with server-side email verification and year-level
+              validation across levels 1 to 4.
+            </p>
+            <div class="card-footer">
+              <span class="db-name">DB: student_db</span>
+              <span class="launch-link">Open on Localhost &rarr;</span>
+            </div>
+          </a>
+
+          <a href="http://localhost/hotel-booking-system/index.php" target="_blank" rel="noopener" class="project-card" data-category="operations">
+            <div class="card-top">
+              <span class="tag">PHP &bull; MySQL &bull; PDO</span>
+              <span class="port-badge">/hotel-booking-system</span>
+            </div>
+            <h3>Hotel Booking Information System</h3>
+            <p>
+              Handles inn room reservations with YYYY-MM-DD calendar validation ensuring check-out dates
+              always follow check-in dates.
+            </p>
+            <div class="card-footer">
+              <span class="db-name">DB: hotel_booking_db</span>
+              <span class="launch-link">Open on Localhost &rarr;</span>
+            </div>
+          </a>
+
+          <a href="http://localhost/product-system/index.php" target="_blank" rel="noopener" class="project-card" data-category="operations">
+            <div class="card-top">
+              <span class="tag">PHP &bull; MySQL &bull; PDO</span>
+              <span class="port-badge">/product-system</span>
+            </div>
+            <h3>Product Information System</h3>
+            <p>
+              Controls supply shop inventory with two-decimal currency formatting, price precision checks,
+              and non-negative integer stock counts.
+            </p>
+            <div class="card-footer">
+              <span class="db-name">DB: product_db</span>
+              <span class="launch-link">Open on Localhost &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Technical Stack &amp; Coursework</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Software Engineering &amp; Architecture</h3>
+            <ul>
+              <li>Object-Oriented Programming (OOP)</li>
+              <li>Data Structures &amp; Algorithms</li>
+              <li>Modular System Design &amp; Debugging</li>
+              <li>Local Apache &amp; MySQL Server Setup</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Web &amp; Database Systems</h3>
+            <ul>
+              <li>PHP 8 &amp; PDO Prepared Statements</li>
+              <li>MySQL Schema Design &amp; phpMyAdmin</li>
+              <li>Semantic HTML5 &amp; Responsive CSS3</li>
+              <li>Input Validation &amp; XSS Output Escaping</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools &amp; Workflow</h3>
+            <ul>
+              <li>XAMPP Local Development Stack</li>
+              <li>Git &amp; GitHub Version Control</li>
+              <li>VS Code &amp; Browser DevTools</li>
+              <li>Technical Documentation &amp; Testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="eyebrow">Connect</span>
+            <h2>Let's Collaborate</h2>
+            <p>
+              Open to software development discussions, junior developer or software engineering internship opportunities,
+              and web systems collaboration at Cotabato State University.
+            </p>
+          </div>
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-label">Student</span>
+              <span>Al-Aziz C. Ahaddin (BSIT-3A)</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">University</span>
+              <span>Cotabato State University</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com" target="_blank" rel="noopener">github.com/alaziz-ahaddin</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Al-Aziz C. Ahaddin &bull; BSIT-3A, Cotabato State University</p>
+      <p class="footer-note">Trying to redeem myself &amp; and be the man that you deserve.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
